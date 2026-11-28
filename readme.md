@@ -1,4 +1,5 @@
-# crypto-hash
+# crypto-hash =1
+=2
 
 > Tiny hashing module that uses the native crypto API in Node.js and the browser
 
